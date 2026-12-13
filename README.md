@@ -19,6 +19,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0206-reverse-linked-list) |
