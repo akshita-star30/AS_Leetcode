@@ -18,9 +18,14 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 ## Linked List
 |  |
 | ------- |
+| [0086-partition-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0086-partition-list) |
 | [0707-design-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0707-design-linked-list) |
 ## Design
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0707-design-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0086-partition-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0086-partition-list) |
 <!---LeetCode Topics End-->
