@@ -19,6 +19,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0086-partition-list) |
+| [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0876-middle-of-the-linked-list) |
@@ -30,9 +31,18 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0086-partition-list) |
+| [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0206-reverse-linked-list) |
+## Hash Table
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
