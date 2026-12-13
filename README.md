@@ -15,6 +15,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/akshita-star30/AS_Leetcode/tree/master/0009-palindrome-number) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/akshita-star30/AS_Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Linked List
 |  |
 | ------- |
@@ -25,6 +26,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 | [0206-reverse-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0206-reverse-linked-list) |
 | [0707-design-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/akshita-star30/AS_Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Design
 |  |
 | ------- |
