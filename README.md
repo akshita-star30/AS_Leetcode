@@ -27,6 +27,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 | [0083-remove-duplicates-from-sorted-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/akshita-star30/AS_Leetcode/tree/master/0092-reverse-linked-list-ii) |
+| [0138-copy-list-with-random-pointer](https://github.com/akshita-star30/AS_Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0206-reverse-linked-list) |
@@ -55,6 +56,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 ## Hash Table
 |  |
 | ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/akshita-star30/AS_Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 ## Floyd's Cycle Finding Algorithm
 |  |
