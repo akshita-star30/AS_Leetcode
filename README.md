@@ -31,6 +31,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 | [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0707-design-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/akshita-star30/AS_Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -45,6 +46,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 | [0086-partition-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
+| [0234-palindrome-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -53,6 +55,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 | [0024-swap-nodes-in-pairs](https://github.com/akshita-star30/AS_Leetcode/tree/master/0024-swap-nodes-in-pairs) |
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Hash Table
 |  |
 | ------- |
@@ -66,6 +69,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
+| [0234-palindrome-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Divide and Conquer
 |  |
 | ------- |
