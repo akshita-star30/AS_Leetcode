@@ -6,6 +6,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 ## Array
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/akshita-star30/AS_Leetcode/tree/master/0622-design-circular-queue) |
 | [1480-running-sum-of-1d-array](https://github.com/akshita-star30/AS_Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
@@ -32,6 +33,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0622-design-circular-queue](https://github.com/akshita-star30/AS_Leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/akshita-star30/AS_Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -39,6 +41,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/akshita-star30/AS_Leetcode/tree/master/0155-min-stack) |
+| [0622-design-circular-queue](https://github.com/akshita-star30/AS_Leetcode/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0707-design-linked-list) |
 ## Two Pointers
 |  |
@@ -88,4 +91,8 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/akshita-star30/AS_Leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/akshita-star30/AS_Leetcode/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
