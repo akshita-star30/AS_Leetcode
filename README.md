@@ -38,6 +38,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/akshita-star30/AS_Leetcode/tree/master/0155-min-stack) |
 | [0707-design-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0707-design-linked-list) |
 ## Two Pointers
 |  |
@@ -69,6 +70,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/akshita-star30/AS_Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Divide and Conquer
 |  |
