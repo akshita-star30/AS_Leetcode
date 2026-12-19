@@ -51,6 +51,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 | [0141-linked-list-cycle](https://github.com/akshita-star30/AS_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0344-reverse-string](https://github.com/akshita-star30/AS_Leetcode/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -95,4 +96,8 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/akshita-star30/AS_Leetcode/tree/master/0622-design-circular-queue) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/akshita-star30/AS_Leetcode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
