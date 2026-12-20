@@ -7,6 +7,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/akshita-star30/AS_Leetcode/tree/master/0622-design-circular-queue) |
+| [0739-daily-temperatures](https://github.com/akshita-star30/AS_Leetcode/tree/master/0739-daily-temperatures) |
 | [1480-running-sum-of-1d-array](https://github.com/akshita-star30/AS_Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
@@ -76,6 +77,7 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 | [0143-reorder-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/akshita-star30/AS_Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/akshita-star30/AS_Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/akshita-star30/AS_Leetcode/tree/master/0739-daily-temperatures) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -100,4 +102,8 @@ Building software & sharpening DSA skills. Check out my LeetCode solutions & sta
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/akshita-star30/AS_Leetcode/tree/master/0344-reverse-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/akshita-star30/AS_Leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
